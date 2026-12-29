@@ -426,19 +426,40 @@ html:not(.js) .reveal{opacity:1;transform:none}
   </div>
 </section>
 
+<style>
+#who .wl{font-family:var(--disp);font-weight:600;font-size:clamp(20px,2.3vw,29px);line-height:1.38;color:#fff;margin-top:20px;max-width:30em}
+#who .wl em{font-style:normal;color:var(--gold)}
+#who .w2{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:34px}
+#who .wp{border-radius:22px;padding:32px 34px;background:#14141B;border:1px solid rgba(255,255,255,.12)}
+#who .wp.a{background:linear-gradient(150deg,#F1592A,#C93C14);border:none}
+#who .wh{font-size:16px;font-weight:700;color:#FF9A75}
+#who .wp.a .wh{color:#fff}
+#who ul{list-style:none;margin-top:10px}
+#who li{font-size:19px;line-height:1.45;font-weight:600;color:#fff;padding:17px 0;border-bottom:1px solid rgba(255,255,255,.13)}
+#who li:last-child{border:none;padding-bottom:0}
+#who .wb{font-family:var(--disp);font-weight:700;font-size:clamp(22px,2.3vw,29px);line-height:1.28;color:#fff;margin-top:18px}
+#who .wt{font-size:18px;line-height:1.55;font-weight:500;color:#fff;margin-top:18px}
+#who .wc{margin-top:40px;font-size:19px;font-weight:700;color:#fff}
+#who .wg{display:grid;grid-template-columns:repeat(5,1fr);gap:1px;margin-top:18px;border-radius:18px;overflow:hidden;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.14)}
+#who .wg div{display:flex;align-items:center;justify-content:center;background:#101016;color:#fff;font-size:18px;font-weight:700;text-align:center;padding:25px 10px}
+#who .we{margin-top:34px;font-size:20px;line-height:1.5;font-weight:700;color:var(--gold)}
+@media(max-width:860px){#who .w2{grid-template-columns:1fr}#who .wp{padding:26px 22px}#who .wg{grid-template-columns:1fr 1fr}#who .wg div{font-size:16px;padding:20px 8px}#who li{font-size:18px}}
+</style>
 <section class="sec-wide reveal" id="who">
   <h2 class="h2" style="margin-top:0">Хто робить</h2>
-  <p class="intro who"><b>Ми — Yusti AI Production, студія AI-продакшну.</b> Працюємо лише з великими й амбітними забудовниками. Схоже, тут буде метч.</p>
-  <div class="rnote whol">До нас приходять з такими цілями:</div>
-  <div class="need three">
-    <div class="tcard"><div class="tn" style="margin-top:0">Анонсувати проєкт на важливому заході</div></div>
-    <div class="tcard"><div class="tn" style="margin-top:0">Красиво анонсувати старт продажів</div></div>
-    <div class="tcard"><div class="tn" style="margin-top:0">Продати нерухомість</div><div class="td">Комерційну, інвестиційну та житлову, через рекламу в соцмережах.</div></div>
+  <p class="wl">Ми — Yusti AI Production, студія AI-продакшну. Працюємо лише з великими й амбітними забудовниками. <em>Схоже, тут буде метч.</em></p>
+  <div class="w2">
+    <div class="wp"><div class="wh">З якими цілями до нас приходять</div>
+      <ul><li>Анонсувати проєкт на важливому заході</li><li>Красиво анонсувати старт продажів</li><li>Продати комерційну, інвестиційну та житлову нерухомість через рекламу в соцмережах</li></ul>
+    </div>
+    <div class="wp a"><div class="wh">Як ми працюємо</div>
+      <div class="wb">Не AI-слоп, а продакшн найвищого рівня</div>
+      <p class="wt">Глибоко вивчаємо ваш проєкт і даємо персоналізовані рішення на основі досвіду й передових технологій. Щоб ви пишалися вашим проєктом і продавали квадратні метри.</p>
+    </div>
   </div>
-  <p class="intro who">Глибоко вивчаємо ваш проєкт і даємо персоналізовані рішення на основі досвіду й передових технологій, щоб ви пишалися вашим проєктом і продавали квадратні метри <b>не через AI-слоп, а через продакшн найвищого рівня</b>.</p>
-  <p class="intro who">Ми на ринку вже більше року і за цей час встигли попрацювати з такими клієнтами:</p>
-  <div class="cl"><span>Sensar Development</span><span>SAGA</span><span>Green Rest Invest</span><span>Ribas Group</span><span>Daytona Group</span><span>GDS</span><span>Буде Дім</span><span>Family Park</span><span>Галпрофбуд</span><span>Новий хутір</span><span class="o">та інші</span></div>
-  <p class="intro who"><b>Будемо раді працювати з вами і допомагати у великій справі — розбудові України.</b></p>
+  <div class="wc">Ми на ринку вже більше року. Серед наших клієнтів:</div>
+  <div class="wg"><div>Sensar Development</div><div>SAGA</div><div>Green Rest Invest</div><div>Ribas Group</div><div>Daytona Group</div><div>GDS</div><div>Буде Дім</div><div>Family Park</div><div>Галпрофбуд</div><div>Новий хутір</div></div>
+  <p class="we">Будемо раді працювати з вами і допомагати у великій справі — розбудові України.</p>
 </section>
 
 <section class="sec-wide reveal" id="scenes">
